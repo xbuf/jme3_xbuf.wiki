@@ -24,8 +24,27 @@ Install a pre-configured application ready to connect to blender.
 # Level 2
 
 Export your data from blender via `File > Export > xbuf`, external assets like images are stored into the directory define in the Render property panel (when xbuf renderer is selected).
+
 Load your xbuf data into your jme app : 
 ```
+import jme3_ext_xbuf.XbufLoader;
+...
+assetManager.registerLoader(XbufLoader.class, "xbuf");
+assetManager.loadModel("Models/xxxxx.xbuf");
+```
+
+dependencies setup : 
+```
+repositories {
+	mavenLocal()
+	jcenter()
+	maven { url "http://updates.jmonkeyengine.org/maven/"}
+	maven { url "http://dl.bintray.com/jmonkeyengine/contrib" }
+}
+
+dependencies {
+	compile 'org.xbuf.jme3:jme3_xbuf_loader:0.4+'
+...
 ```
 
 see [samples/xbuf_jaime](https://github.com/xbuf/jme3_xbuf/tree/master/samples/xbuf_jaime) for a runnable sample.
