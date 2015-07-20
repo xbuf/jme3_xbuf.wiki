@@ -11,7 +11,7 @@ Install a pre-configured application ready to connect to blender.
 
 ## On [blender 2.73+](http://www.blender.org/)
 
-1. click the **Download zip** button on [blender_io_xbuf](https://github.com/xbuf/blender_io_xbuf)
+1. click the **[Download ZIP](https://github.com/xbuf/blender_io_xbuf/archive/master.zip)** button on [blender_io_xbuf](https://github.com/xbuf/blender_io_xbuf)
 2. install add-on into blender
   * `File > User Preferences ... > Addons > Install from file ...` select the downloaded zip file
   * enable the plugin **Import-Export: Xbuf Exporter & Render Engine** (check the checkbox)
